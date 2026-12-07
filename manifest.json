@@ -1,0 +1,18 @@
+{
+  "name": "صورة رسمية – منصة حلبسة 7LBSAA",
+  "short_name": "صورة رسمية",
+  "description": "حوّل صورتك العادية لصورة رسمية بخلفية بيضاء جاهزة للطباعة، من غير رفع للسيرفر.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#1d1e1f",
+  "categories": ["photo", "productivity", "utilities"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
